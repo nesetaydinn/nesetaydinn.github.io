@@ -21,25 +21,32 @@ section+section{margin-top:56px;padding-top:32px;border-top:1px solid var(--line
 <p class="soft">Son güncelleme: 1 Ocak 2027</p>
 <p>Pact or Attack bir strateji oyunudur. Harekâtlar internetsiz de oynanır; çok oyunculu maçlar, sıralama, ilerleme yedeği, reklamlar ve satın alma internet ister.</p>
 <h2>Bizim tuttuğumuz veriler</h2>
-<p>Oyunu kullanmaya başladığında sunucumuzda (Supabase) sana ait anonim bir hesap oluşur. Gerçek adın, e-posta adresin ya da telefon numaran istenmez. Sunucuda şunlar tutulur:</p>
+<p>Oyuncu adı seçtiğinde ya da Game Center / Google Play Games girişin varsa sunucumuzda (Supabase) sana ait anonim bir hesap oluşur. Gerçek adın, e-posta adresin ya da telefon numaran istenmez. Sunucuda şunlar tutulur:</p>
 <ul>
 <li>seçtiğin oyuncu adı, karakterin ve sancağın,</li>
-<li>oyun ilerlemen (harekâtlar, yıldızlar, kartlar, oyun parası, ayarlar) ve oyunda satın aldığın ürünlerin kaydı,</li>
-<li>çok oyunculu maçların, kupan ve sıralaman,</li>
-<li>giriş yaptıysan Game Center ya da Google Play Games oyuncu kimliğin. Bu yalnız oyunu silip yeniden kurduğunda ilerlemeni geri getirmek içindir.</li>
+<li>oyun ilerlemen (harekâtlar, yıldızlar, kartlar, oyun parası, ayarlar) ve oyunda satın aldığın ürünlerin kaydı (ürün ve işlem numarası),</li>
+<li>çok oyunculu maçların (verdiğin emirler, kartların, yaverin, rütben, bağlantı süren), kupan, sıralaman, maçtan çıkma ve ceza kayıtların,</li>
+<li>giriş yaptıysan Game Center ya da Google Play Games oyuncu kimliğin. Bununla oyunu silip yeniden kurduğunda ya da başka bir cihazda açtığında ilerlemen geri gelir.</li>
 </ul>
-<p>Oyuncu adın, karakterin, sancağın ve kupan öbür oyunculara görünür. Bu verileri satmayız, reklam için kullanmayız.</p>
+<p>Sıralamada oyuncu adın, karakterin, sancağın ve kupan bütün oyunculara görünür. Aynı odadaki ya da maçtaki oyuncular bunlara ek olarak rütbeni, kartlarını, yaverini, bağlantı durumunu ve varsa kalan ceza süreni görür. Bu verileri satmayız, reklam için kullanmayız.</p>
+<p>Her internet hizmetinde olduğu gibi, oyun sunucuya bağlanırken internet adresin (IP) sunucunun teknik kayıtlarına geçebilir. Verilerin, yaşadığın ülkenin dışındaki sunucularda tutulabilir. Hesap verilerin, hesabını silene kadar saklanır; bazı kayıtlar silmeden sonra da bir süre kalır (<a href="#sil">Verilerini silmek</a>).</p>
+<h2>Başarımlar ve sıralama tabloları</h2>
+<p>Game Center ya da Google Play Games girişin varsa oyun kazandığın başarımları, toplam yıldızını ve kupanı o hizmete gönderir; orada kimin görebileceğini o hizmetin ayarları belirler. Bu kayıtlar hesabını bizden silince silinmez, Apple ya da Google hesabından yönetilir.</p>
 <h2 id="reklam">Reklamlar</h2>
-<p>Oyundaki reklamları Google AdMob gösterir. Google; cihazının reklam kimliğini, yaklaşık konumunu (internet adresinden), reklamlarla etkileşimini, tanılama ve kilitlenme bilgilerini toplayabilir. iPhone'da reklam kimliği yalnız izin verirsen kullanılır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklamlardan önce onayın sorulur; kararını oyunun ayarlarından sonradan değiştirebilirsin. İlk açılışta yaş grubun sorulur: seçimin yalnız telefonunda saklanır, sunucumuza gitmez. 18 yaşından küçüklere kişiye özel reklam gösterilmemesi için Google'a yalnız yaş grubunu belirten işaret iletilir. Google'ın verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+<p>Oyundaki reklamları Google AdMob gösterir. Google; cihazının reklam kimliğini, yaklaşık konumunu (internet adresinden), reklamlarla etkileşimini, tanılama ve kilitlenme bilgilerini toplayabilir. iPhone'da reklam kimliği yalnız izin verirsen kullanılır. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de 18 yaş ve üstündekilere reklamlardan önce onay sorulur; kararını oyunun ayarlarından sonradan değiştirebilirsin. İlk açılışta yaş grubun sorulur: seçimin yalnız telefonunda saklanır, sunucumuza gitmez. 18 yaşından küçüklere onay sorulmaz; onlar için Google'dan yalnız kişiye özel olmayan reklam istenir ve yaş grubunu belirten bir işaret iletilir. Google'ın verileri nasıl kullandığı: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
 <h2>Bildirimler</h2>
-<p>İzin verirsen oyun günlük takviye, sıralama ve yarım kalan harekât için bildirim gösterir. Bildirimler telefonunun içinde hazırlanır, bunun için sunucuya bilgi gönderilmez. Oyunun ya da telefonunun ayarlarından kapatabilirsin.</p>
+<p>İzin verirsen oyun günlük takviye, sıralama, yarım kalan harekât, kart yükseltme, halkın güveni ve yaverinden mektup için bildirim gösterir. Bildirimler telefonunun içinde hazırlanır, bunun için sunucuya bilgi gönderilmez. Oyunun ya da telefonunun ayarlarından kapatabilirsin.</p>
 <h2>Satın alma</h2>
-<p>Ödemeler App Store ya da Google Play üzerinden yapılır. Kart ve ödeme bilgilerin bize ulaşmaz; oyuna yalnız hangi ürünün alındığı ve işlem numarası bildirilir.</p>
+<p>Ödemeler App Store ya da Google Play üzerinden yapılır. Kart ve ödeme bilgilerin bize ulaşmaz; oyuna yalnız hangi ürünün alındığı ve işlem numarası bildirilir. Bu kayıt, satın aldıklarını geri getirebilmek için ilerlemenle birlikte sunucuda da saklanır.</p>
+<h2>Telefonunun izinleri</h2>
+<p>Harekâtın filmi telefonunda hazırlanır, yalnız sen paylaşırsan ya da kaydedersen telefondan çıkar. Hesap silerken istenen telefon şifresi ya da yüz tanıma telefonunda doğrulanır, oyuna yalnız sonucu bildirilir. Oda kodu alanı boşken "Katıl"a basarsan oyun kopyaladığın metinde oda kodu arar; yalnız bulduğu 6 haneli kod odaya katılmak için sunucuya gider, metnin kalanı saklanmaz ve gönderilmez.</p>
 <h2 id="sil">Verilerini silmek</h2>
-<p>Oyunda <b>Ayarlar → Hesap → Hesabımı sil</b> düğmesi hesabını, ilerlemeni, adını, kupanı ve oyun hesabı bağlantını sunucudan kalıcı olarak siler. Son oynadığın çok oyunculu maçların kaydında oyuncu adın kısa bir süre daha durabilir; iki günü geçen maç kayıtları yeni maçlar kuruldukça silinir.</p>
-<p>Oyunu açamıyorsan <a href="mailto:nesetaydinn@gmail.com?subject=Pact%20or%20Attack%20hesap%20silme">nesetaydinn@gmail.com</a> adresine oyuncu adını yazarak silme isteyebilirsin.</p>
+<p>Oyunda <b>Ayarlar → Hesap → Hesabımı sil</b> düğmesi hesabını, ilerlemeni, adını, kupanı ve oyun hesabı bağlantını sunucudan kalıcı olarak siler. Son oynadığın çok oyunculu maçların kaydında oyuncu adın, karakterin, sancağın, kupan, kartların, yaverin, rütben, bağlantı süren ve emirlerin bir süre daha durur; iki günü geçen maç kayıtları yeni maçlar kuruldukça silinir. Hesap bağlama denemelerinin güvenlik kaydı da aynı biçimde sonradan silinir. Telefonundaki yaş grubu seçimi ve bildirim ayarı, oyunu kaldırınca silinir.</p>
+<p>Oyunu açamıyorsan <a href="mailto:nesetaydinn@gmail.com?subject=Pact%20or%20Attack%20hesap%20silme">nesetaydinn@gmail.com</a> adresine oyuncu adını yazarak silme isteyebilirsin. Hesabın sana ait olduğunu doğrulamak için birkaç soru sorabiliriz.</p>
+<h2>Hakların</h2>
+<p>Hakkında tuttuğumuz verileri öğrenmek, bir kopyasını almak, düzeltilmesini ya da silinmesini istemek ve kullanılmasına itiraz etmek için aşağıdaki adrese yazabilirsin. Yaşadığın ülkenin veri koruma kurumuna da başvurabilirsin.</p>
 <h2>Çocuklar</h2>
-<p>Oyun 13 yaşından küçüklere yönelik değildir ve onlardan bilerek veri toplamaz.</p>
+<p>Oyun 13 yaşından küçüklere yönelik değildir. İlk açılışta "12 ve altı" seçilirse oyun sunucumuzda hesap açmaz; oyuncu adı, ilerleme ve satın alma kaydı yalnız telefonda kalır, çok oyunculu maçlar, sıralama ve başarımlar kapalıdır. Reklamlar çocuklara uygun ve kişiye özel olmayan biçimde istenir. 13 yaşından küçük bir çocuğun verisinin bizde olduğunu düşünüyorsan aşağıdaki adrese yaz, sileriz.</p>
 <h2>İletişim</h2>
 <p>Neşet Aydın · <a href="mailto:nesetaydinn@gmail.com">nesetaydinn@gmail.com</a></p>
 </section>
@@ -49,25 +56,32 @@ section+section{margin-top:56px;padding-top:32px;border-top:1px solid var(--line
 <p class="soft">Last updated: 1 January 2027</p>
 <p>Pact or Attack is a strategy game. Operations can be played offline; multiplayer matches, rankings, progress backup, ads and purchases need an internet connection.</p>
 <h2>Data we keep</h2>
-<p>When you start using the game, an anonymous account is created for you on our server (Supabase). We do not ask for your real name, e-mail address or phone number. The server keeps:</p>
+<p>When you choose a player name, or if you are signed in to Game Center or Google Play Games, an anonymous account is created for you on our server (Supabase). We do not ask for your real name, e-mail address or phone number. The server keeps:</p>
 <ul>
 <li>the player name, character and flag you choose,</li>
-<li>your game progress (operations, stars, cards, in-game currency, settings) and a record of the items you bought in the game,</li>
-<li>your multiplayer matches, cups and ranking,</li>
-<li>your Game Center or Google Play Games player ID, if you are signed in. It is used only to bring your progress back after you reinstall the game.</li>
+<li>your game progress (operations, stars, cards, in-game currency, settings) and a record of the items you bought in the game (item and transaction number),</li>
+<li>your multiplayer matches (the orders you give, your cards, aide, rank and connection delay), your cups, ranking, and records of leaving matches and penalties,</li>
+<li>your Game Center or Google Play Games player ID, if you are signed in. It brings your progress back after you reinstall the game or open it on another device.</li>
 </ul>
-<p>Your player name, character, flag and cups are visible to other players. We do not sell this data and do not use it for advertising.</p>
+<p>In the rankings, your player name, character, flag and cups are visible to all players. Players in the same room or match also see your rank, cards, aide, connection status and any remaining penalty time. We do not sell this data and do not use it for advertising.</p>
+<p>As with any internet service, your internet (IP) address may appear in the server's technical logs when the game connects. Your data may be kept on servers outside the country you live in. Your account data is kept until you delete your account; some records remain for a while after deletion (<a href="#delete">Deleting your data</a>).</p>
+<h2>Achievements and leaderboards</h2>
+<p>If you are signed in to Game Center or Google Play Games, the game sends the achievements you earn, your total stars and your cups to that service; that service's settings decide who can see them there. Deleting your account with us does not remove these records; you manage them from your Apple or Google account.</p>
 <h2 id="ads">Ads</h2>
-<p>Ads in the game are shown by Google AdMob. Google may collect your device's advertising ID, your approximate location (from your internet address), your interactions with ads, and diagnostic and crash information. On iPhone the advertising ID is used only if you allow it. In the European Economic Area, the United Kingdom and Switzerland you are asked for consent before ads are shown, and you can change your choice later in the game's settings. On first launch you are asked for your age group: your choice is stored only on your phone and is not sent to our server. So that players under 18 are not shown personalised ads, only a marker for the age group is passed to Google. How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+<p>Ads in the game are shown by Google AdMob. Google may collect your device's advertising ID, your approximate location (from your internet address), your interactions with ads, and diagnostic and crash information. On iPhone the advertising ID is used only if you allow it. In the European Economic Area, the United Kingdom and Switzerland, players aged 18 or over are asked for consent before ads are shown and can change their choice later in the game's settings. On first launch you are asked for your age group: your choice is stored only on your phone and is not sent to our server. Players under 18 are not asked for consent; for them we request only non-personalised ads from Google and pass on a marker for the age group. How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
 <h2>Notifications</h2>
-<p>If you allow it, the game shows notifications about daily supplies, your ranking and unfinished operations. They are prepared on your phone; nothing is sent to a server for them. You can turn them off in the game's settings or in your phone's settings.</p>
+<p>If you allow it, the game shows notifications about daily supplies, your ranking, unfinished operations, card upgrades, public trust and letters from your aide. They are prepared on your phone; nothing is sent to a server for them. You can turn them off in the game's settings or in your phone's settings.</p>
 <h2>Purchases</h2>
-<p>Payments are made through the App Store or Google Play. Your card and payment details never reach us; the game is told only which item was bought and the transaction number.</p>
+<p>Payments are made through the App Store or Google Play. Your card and payment details never reach us; the game is told only which item was bought and the transaction number. So that your purchases can be restored, this record is also kept on the server with your progress.</p>
+<h2>Access on your phone</h2>
+<p>The film of an operation is made on your phone and leaves it only if you share or save it. The phone passcode or face recognition asked for when deleting an account is checked by your phone; the game is told only the result. If you tap "Join" while the room code field is empty, the game looks for a room code in the text you copied; only the 6-character code it finds is sent to the server to join the room, and the rest of the text is not stored or sent.</p>
 <h2 id="delete">Deleting your data</h2>
-<p>In the game, <b>Settings → Account → Delete my account</b> permanently removes your account, progress, name, cups and game account link from the server. Your player name may remain in the record of your most recent multiplayer matches for a short time; match records older than two days are removed as new matches are created.</p>
-<p>If you cannot open the game, write to <a href="mailto:nesetaydinn@gmail.com?subject=Pact%20or%20Attack%20account%20deletion">nesetaydinn@gmail.com</a> with your player name and ask for deletion.</p>
+<p>In the game, <b>Settings → Account → Delete my account</b> permanently removes your account, progress, name, cups and game account link from the server. Your player name, character, flag, cups, cards, aide, rank, connection delay and orders stay for a while in the record of your most recent multiplayer matches; match records older than two days are removed as new matches are created. The security record of account linking attempts is likewise removed later. The age group choice and notification setting on your phone are removed when you uninstall the game.</p>
+<p>If you cannot open the game, write to <a href="mailto:nesetaydinn@gmail.com?subject=Pact%20or%20Attack%20account%20deletion">nesetaydinn@gmail.com</a> with your player name and ask for deletion. We may ask a few questions to check that the account is yours.</p>
+<h2>Your rights</h2>
+<p>You can write to the address below to learn what data we hold about you, get a copy, have it corrected or deleted, or object to its use. You can also contact the data protection authority of the country you live in.</p>
 <h2>Children</h2>
-<p>The game is not directed at children under 13 and does not knowingly collect data from them.</p>
+<p>The game is not directed at children under 13. If "12 or under" is chosen on first launch, the game opens no account on our server: the player name, progress and purchase record stay only on the phone, and multiplayer matches, rankings and achievements are closed. Ads are requested as child-appropriate and non-personalised. If you think we hold data of a child under 13, write to the address below and we will delete it.</p>
 <h2>Contact</h2>
 <p>Neşet Aydın · <a href="mailto:nesetaydinn@gmail.com">nesetaydinn@gmail.com</a></p>
 </section>
