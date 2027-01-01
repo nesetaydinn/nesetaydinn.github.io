@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pact or Attack</title>
+<meta name="description" content="Give orders, make a deal or strike. Turn-based war for every region on the map.">
+<meta property="og:title" content="Pact or Attack"><meta property="og:image" content="https://nesetaydinn.github.io/pact-or-attack/paylasim.jpg">
+<link rel="icon" href="ikon.png">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:#111b2a;color:#e8ecf2;font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:32px 16px 64px}
+header{display:flex;align-items:center;gap:16px}
+header img{width:72px;height:72px;border-radius:16px}
+h1{font-size:2rem;line-height:1.1;margin:0;letter-spacing:.02em;text-transform:uppercase}
+.dil{margin-left:auto;display:flex;gap:4px}
+.dil button{min-width:44px;min-height:44px;background:none;border:0;border-bottom:2px solid transparent;color:#9fb0c5;font:inherit;cursor:pointer}
+.dil button[aria-pressed=true]{color:#fff;border-color:#7db2ee}
+.slogan{font-size:1.35rem;font-weight:700;margin:1.2em 0 .2em}
+section{max-width:640px}
+.soft{color:#9fb0c5;font-size:.95rem}
+a{color:#7db2ee}
+.mag{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}
+.mag>*{padding:10px 18px;border:1px solid #38506e;border-radius:8px;color:#c4d0de;text-decoration:none}
+.oyun{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0}
+.oyun img{width:100%;height:auto;border-radius:14px;border:1px solid #2a3a50;display:block}
+@media (max-width:640px){.oyun{grid-template-columns:repeat(2,1fr)}h1{font-size:1.5rem}}
+</style></head>
+<body><main>
+<header><img src="ikon.png" alt=""><h1>Pact or Attack</h1><div class="dil"><button data-s="tr">TR</button><button data-s="en">EN</button></div></header>
+<!-- YAYINDAN SONRA: .mag içindeki <span> kutuları mağaza bağlantılarıyla değiştir:
+<a href="https://apps.apple.com/app/idSAYISAL_KIMLIK">App Store</a> ve <a href="https://play.google.com/store/apps/details?id=PAKET_ADI">Google Play</a> -->
+<section lang="tr" data-l="tr">
+<p class="slogan">Anlaş ya da saldır</p>
+<p>Komuta sende. Haritayı oku, emrini ver, turu bitir. Bütün taraflar aynı anda hamle yapar: rakibin nereye yürüdüğünü ancak emirler çözülünce görürsün.</p>
+<p>Emrini ver, turu bitir: herkes aynı anda hamle yapar. Rakibinle anlaş ya da topraklarını al. Sekiz kıtada 48 harekât seni bekliyor.</p>
+<div class="mag"><span>App Store: yakında</span><span>Google Play: yakında</span></div>
+<p class="soft">Ücretsizdir; reklam ve isteğe bağlı satın alma içerir. Sekiz dilde oynanır.</p>
+<p><a href="gizlilik.html#tr">Gizlilik politikası</a> · Destek: <a href="mailto:nesetaydinn@gmail.com">nesetaydinn@gmail.com</a></p>
+</section>
+<section lang="en" data-l="en">
+<p class="slogan">Make a deal or attack</p>
+<p>You are in command. Read the map, give your orders, end the turn. Every side moves at the same time, so you only learn where your rival marched once the orders play out.</p>
+<p>Give your orders and end the turn: every side moves at once. Make a deal with your rival or take their land. 48 operations on eight continents.</p>
+<div class="mag"><span>App Store: coming soon</span><span>Google Play: coming soon</span></div>
+<p class="soft">Free, with ads and optional purchases. Available in eight languages.</p>
+<p><a href="gizlilik.html#en">Privacy policy</a> · Support: <a href="mailto:nesetaydinn@gmail.com">nesetaydinn@gmail.com</a></p>
+</section>
+<div class="oyun"><img src="oyun_1.webp" width="540" height="1170" alt="" loading="lazy"><img src="oyun_2.webp" width="540" height="1170" alt="" loading="lazy"><img src="oyun_3.webp" width="540" height="1170" alt="" loading="lazy"><img src="oyun_4.webp" width="540" height="1170" alt="" loading="lazy"></div>
+</main>
+<script>
+const sec=l=>{document.documentElement.lang=l;document.querySelectorAll('[data-l]').forEach(e=>e.hidden=e.dataset.l!==l);document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===l))};
+document.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>sec(b.dataset.s));
+sec((navigator.language||'en').startsWith('tr')?'tr':'en');
+</script></body></html>
